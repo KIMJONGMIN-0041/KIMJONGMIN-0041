@@ -11,35 +11,35 @@
     <text x="30" y="157" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#ffffff" font-weight="500" letter-spacing="0.5">Last <tspan fill="#D08BF5">30</tspan> days</text>
     <g transform="translate(30, 164)">
       <line x1="0" y1="30" x2="239" y2="30" stroke="#424245" stroke-width="0.5" opacity="0.4" />
-      <rect x="0" y="18" width="7" height="12" fill="#adadad" rx="2" data-day-tokens="13131794" />
-      <rect x="8" y="22" width="7" height="8" fill="#898989" rx="2" data-day-tokens="8030804" />
-      <rect x="16" y="20" width="7" height="10" fill="#898989" rx="2" data-day-tokens="10741749" />
-      <rect x="24" y="7" width="7" height="23" fill="#d5d5d5" rx="2" data-day-tokens="24243925" />
-      <rect x="32" y="0" width="7" height="30" fill="#ffffff" rx="2" data-day-tokens="31976498" />
-      <rect x="40" y="12" width="7" height="18" fill="#adadad" rx="2" data-day-tokens="18881706" />
-      <rect x="48" y="21" width="7" height="9" fill="#898989" rx="2" data-day-tokens="9198932" />
-      <rect x="56" y="18" width="7" height="12" fill="#898989" rx="2" data-day-tokens="12291020" />
-      <rect x="64" y="23" width="7" height="7" fill="#898989" rx="2" data-day-tokens="7041542" />
-      <rect x="72" y="23" width="7" height="7" fill="#898989" rx="2" data-day-tokens="7865555" />
-      <rect x="80" y="15" width="7" height="15" fill="#adadad" rx="2" data-day-tokens="15518450" />
-      <rect x="88" y="22" width="7" height="8" fill="#898989" rx="2" data-day-tokens="8974944" />
-      <rect x="96" y="21" width="7" height="9" fill="#898989" rx="2" data-day-tokens="9067273" />
-      <rect x="104" y="23" width="7" height="7" fill="#898989" rx="2" data-day-tokens="7437616" />
-      <rect x="112" y="28" width="7" height="2" fill="#646464" rx="2" data-day-tokens="106216" />
-      <rect x="120" y="23" width="7" height="7" fill="#898989" rx="2" data-day-tokens="7215905" />
-      <rect x="128" y="28" width="7" height="2" fill="#646464" rx="2" data-day-tokens="2209363" />
-      <rect x="136" y="12" width="7" height="18" fill="#adadad" rx="2" data-day-tokens="19161739" />
-      <rect x="144" y="13" width="7" height="17" fill="#adadad" rx="2" data-day-tokens="18363320" />
-      <rect x="152" y="12" width="7" height="18" fill="#adadad" rx="2" data-day-tokens="19088331" />
-      <rect x="160" y="21" width="7" height="9" fill="#898989" rx="2" data-day-tokens="9206103" />
-      <rect x="168" y="20" width="7" height="10" fill="#898989" rx="2" data-day-tokens="10177646" />
-      <rect x="176" y="25" width="7" height="5" fill="#646464" rx="2" data-day-tokens="4909707" />
-      <rect x="184" y="23" width="7" height="7" fill="#898989" rx="2" data-day-tokens="7771744" />
-      <rect x="192" y="21" width="7" height="9" fill="#898989" rx="2" data-day-tokens="9491056" />
-      <rect x="200" y="27" width="7" height="3" fill="#646464" rx="2" data-day-tokens="2899179" />
-      <rect x="208" y="17" width="7" height="13" fill="#adadad" rx="2" data-day-tokens="14263058" />
-      <rect x="216" y="27" width="7" height="3" fill="#646464" rx="2" data-day-tokens="2860414" />
-      <rect x="224" y="28" width="7" height="2" fill="#646464" rx="2" data-day-tokens="707520" />
+      <rect x="0" y="22" width="7" height="8" fill="#898989" rx="2" data-day-tokens="8030804" />
+      <rect x="8" y="20" width="7" height="10" fill="#898989" rx="2" data-day-tokens="10741749" />
+      <rect x="16" y="7" width="7" height="23" fill="#d5d5d5" rx="2" data-day-tokens="24243925" />
+      <rect x="24" y="0" width="7" height="30" fill="#ffffff" rx="2" data-day-tokens="31976498" />
+      <rect x="32" y="12" width="7" height="18" fill="#adadad" rx="2" data-day-tokens="18881706" />
+      <rect x="40" y="21" width="7" height="9" fill="#898989" rx="2" data-day-tokens="9198932" />
+      <rect x="48" y="18" width="7" height="12" fill="#898989" rx="2" data-day-tokens="12291020" />
+      <rect x="56" y="23" width="7" height="7" fill="#898989" rx="2" data-day-tokens="7041542" />
+      <rect x="64" y="23" width="7" height="7" fill="#898989" rx="2" data-day-tokens="7865555" />
+      <rect x="72" y="15" width="7" height="15" fill="#adadad" rx="2" data-day-tokens="15518450" />
+      <rect x="80" y="22" width="7" height="8" fill="#898989" rx="2" data-day-tokens="8974944" />
+      <rect x="88" y="21" width="7" height="9" fill="#898989" rx="2" data-day-tokens="9067273" />
+      <rect x="96" y="23" width="7" height="7" fill="#898989" rx="2" data-day-tokens="7437616" />
+      <rect x="104" y="28" width="7" height="2" fill="#646464" rx="2" data-day-tokens="106216" />
+      <rect x="112" y="23" width="7" height="7" fill="#898989" rx="2" data-day-tokens="7215905" />
+      <rect x="120" y="28" width="7" height="2" fill="#646464" rx="2" data-day-tokens="2209363" />
+      <rect x="128" y="12" width="7" height="18" fill="#adadad" rx="2" data-day-tokens="19161739" />
+      <rect x="136" y="13" width="7" height="17" fill="#adadad" rx="2" data-day-tokens="18363320" />
+      <rect x="144" y="12" width="7" height="18" fill="#adadad" rx="2" data-day-tokens="19088331" />
+      <rect x="152" y="21" width="7" height="9" fill="#898989" rx="2" data-day-tokens="9206103" />
+      <rect x="160" y="20" width="7" height="10" fill="#898989" rx="2" data-day-tokens="10177646" />
+      <rect x="168" y="25" width="7" height="5" fill="#646464" rx="2" data-day-tokens="4909707" />
+      <rect x="176" y="23" width="7" height="7" fill="#898989" rx="2" data-day-tokens="7771744" />
+      <rect x="184" y="21" width="7" height="9" fill="#898989" rx="2" data-day-tokens="9491056" />
+      <rect x="192" y="27" width="7" height="3" fill="#646464" rx="2" data-day-tokens="2899179" />
+      <rect x="200" y="17" width="7" height="13" fill="#adadad" rx="2" data-day-tokens="14263058" />
+      <rect x="208" y="27" width="7" height="3" fill="#646464" rx="2" data-day-tokens="2860414" />
+      <rect x="216" y="28" width="7" height="2" fill="#646464" rx="2" data-day-tokens="707520" />
+      <rect x="224" y="28" width="7" height="2" fill="#424245" rx="2" data-day-tokens="0" />
       <rect x="232" y="28" width="7" height="2" fill="#424245" rx="2" data-day-tokens="0" />
     </g>
     <line x1="280" y1="88" x2="280" y2="196" stroke="#424245" stroke-width="1" />
