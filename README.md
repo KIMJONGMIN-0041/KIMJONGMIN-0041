@@ -1,6 +1,6 @@
 # Hi, I'm Zome
 
-[![TokenPhage usage card with Chiikawa](https://kimjongmin-0041.github.io/KIMJONGMIN-0041/badges/KIMJONGMIN-0041.svg?v=private-build)](https://kimjongmin-0041.github.io/KIMJONGMIN-0041/)
+[![TokenPhage usage card with Hachiware](https://kimjongmin-0041.github.io/KIMJONGMIN-0041/badges/KIMJONGMIN-0041.svg?v=private-build)](https://kimjongmin-0041.github.io/KIMJONGMIN-0041/)
 
 ## Education
 
