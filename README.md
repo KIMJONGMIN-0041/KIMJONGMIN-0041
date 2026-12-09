@@ -1,6 +1,8 @@
 # Hi, I'm Zome
 
-[![TokenPhage usage card with Hachiware](https://kimjongmin-0041.github.io/KIMJONGMIN-0041/badges/KIMJONGMIN-0041.svg?v=private-build)](https://kimjongmin-0041.github.io/KIMJONGMIN-0041/)
+[![TokenPhage usage card with Hachiware](https://kimjongmin-0041.github.io/tokenphage-badge-proxy/badges/KIMJONGMIN-0041-hachiware-claude.svg)](https://kimjongmin-0041.github.io/tokenphage-badge-proxy/)
+
+[![TokenPhage annual activity with Hachiware](https://kimjongmin-0041.github.io/tokenphage-badge-proxy/badges/KIMJONGMIN-0041-hachiware-grass-claude.svg)](https://kimjongmin-0041.github.io/tokenphage-badge-proxy/)
 
 ## Education
 
